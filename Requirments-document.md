@@ -1,0 +1,38 @@
+# 요구사항 문서화
+
+### 요구사항 정의서
+- 다양한 사용자 니즈 반영한 기능 및 인터페이스 정의  
+  ![요구사항 정의서](https://github.com/user-attachments/assets/d40f57c3-e5ad-48ca-bf76-6a735bc2a48f)
+
+### 메뉴 구조도
+- 메인화면, 상세화면, 검색화면, 추천화면 구성  
+  ![메뉴 구조도](https://github.com/user-attachments/assets/ae334544-bde7-4b51-b090-2eb35b6ab4e0)
+
+### 시퀀스 다이어그램
+- 로그인 및 추천  
+  ![로그인 및 추천](![](https://github.com/user-attachments/assets/6a8afaa9-ec07-4dd8-b424-1e23f0f6f99f))
+- 리포트 크롤링  
+  ![리포트 크롤링](https://github.com/user-attachments/assets/8ac60a66-cc82-44c8-add3-9a8be9008cf4)
+- 검색  
+  ![검색](https://github.com/user-attachments/assets/35e2cc84-1ad5-47a6-b29f-07f96a8a68a8)
+- 키워드 추출  
+  ![키워드 추출](https://github.com/user-attachments/assets/f6285aaf-53e6-49b9-8ab2-20b08c802a99)
+- 플레이리스트 기능  
+  ![플레이리스트 기능1](https://github.com/user-attachments/assets/1096cea0-f116-4a6b-a12f-350e6109303a)  
+  ![플레이리스트 기능2](https://github.com/user-attachments/assets/9cee8b8b-e5d1-4c31-a3ba-a64da9c3dd35)
+- 오디오 재생 (TTS)  
+  ![오디오 재생](https://github.com/user-attachments/assets/1e46fe4b-2b07-4a78-8591-755993181da9)
+
+### 시스템 구성도
+- Android App → Django 서버 (Azure VM, Docker Compose 배포) → MongoDB  
+- GitHub Actions + GitHub Runner를 통한 CI/CD 구성  
+  ![시스템 구성도](https://github.com/user-attachments/assets/067d1881-415a-4f9e-b523-bf0e186619da)
+
+### 프로토타입
+- 버전별 주요 기능 및 UI 개선 이력  
+  ![프로토타입](https://github.com/user-attachments/assets/b0adafd1-980f-4c73-89d6-51ee00127688)
+
+### 형상관리
+- GitHub, Docker, CI/CD 구축  
+- 추후 ELK 스택 도입 예정
+-

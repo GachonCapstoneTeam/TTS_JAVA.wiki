@@ -1,6 +1,8 @@
 # 요구사항 문서화
 
-### 요구사항 정의서
+##요구사항 정의서
+
+- 프로젝트의 목표와 범위를 정의하고 백엔드,프론트엔드, 디자이너, 이해관계자들 간의 의사소통 도구로 활용
 - 다양한 사용자 니즈 반영한 기능 및 인터페이스 정의  
   ![요구사항 정의서](https://github.com/user-attachments/assets/d40f57c3-e5ad-48ca-bf76-6a735bc2a48f)
 
@@ -10,7 +12,7 @@
 
 ### 시퀀스 다이어그램
 - 로그인 및 추천  
-  ![로그인 및 추천](![](https://github.com/user-attachments/assets/6a8afaa9-ec07-4dd8-b424-1e23f0f6f99f))
+  ![로그인 및 추천](![](https://github.com/user-attachments/assets/94bf90b4-a524-48e8-9e45-1aac6a4ac404))
 - 리포트 크롤링  
   ![리포트 크롤링](https://github.com/user-attachments/assets/8ac60a66-cc82-44c8-add3-9a8be9008cf4)
 - 검색  

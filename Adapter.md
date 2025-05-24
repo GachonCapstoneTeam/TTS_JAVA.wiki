@@ -75,10 +75,3 @@ editor.apply();
 - 즐겨찾기 토글 시 SharedPreferences에 저장하거나 제거하여 상태를 유지함
 
 ---
-
-## 🔗 관련 레이아웃
-
-- `item_layout.xml` : HomeFragment의 각 리스트 항목 레이아웃
-- `itembox.xml` : SearchFragment의 리스트 카드 UI 레이아웃
-
----

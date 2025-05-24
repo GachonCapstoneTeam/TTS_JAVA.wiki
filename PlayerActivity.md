@@ -85,11 +85,3 @@ if (trackIndex < itemList.size() - 1) {
 - 다음/이전 트랙으로 리스트 이동 및 해당 오디오 재생.
 
 ---
-
-## 🔗 관련 클래스
-
-- [`AudioService`](./AudioService.md): 오디오 상태를 공유하는 Foreground Service
-- [`TTSHelper`](./TTSHelper.md): TTS 변환 도우미
-- [`Item`](./Item.md): 리포트 데이터 모델
-
----

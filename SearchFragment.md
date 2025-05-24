@@ -1,121 +1,98 @@
-### 🔍 SearchFragment 주요 로직 정리
+# 🔍 SearchFragment
+
+`SearchFragment`는 사용자가 카테고리별로 리포트를 탐색하거나 키워드를 기반으로 리포트를 검색할 수 있도록 지원하는 화면입니다. `TabLayout`, `EditText`, `RecyclerView`, `Shimmer` 등을 활용하여 **탐색/검색 UI 및 경험**을 제공합니다.
 
 ---
 
-#### 1. 탭 필터링 기능
+## ✅ 주요 기능 요약
 
-- **기능 설명**: 사용자가 상단의 `TabLayout`에서 "전체", "종목", "산업"을 선택하면 해당 카테고리에 맞는 리포트를 서버에서 불러옵니다.
-- **핵심 메서드**: `setupTabListener()`, `fetchItemsFromServer(String category)`
-- **관련 코드**:
-  ```java
-  tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
-      @Override
-      public void onTabSelected(TabLayout.Tab tab) {
-          filterItemsByTab(tab.getPosition());
-      }
-  });
-
-  private void filterItemsByTab(int tabPosition) {
-      switch (tabPosition) {
-          case 0: fetchItemsFromServer("all"); break;
-          case 1: fetchItemsFromServer("stock"); break;
-          case 2: fetchItemsFromServer("industry"); break;
-      }
-  }
-  ```
+| 기능                 | 설명 |
+|----------------------|------|
+| 리포트 카테고리 필터 | 전체 / 종목 / 산업 탭에 따라 서버에서 리포트 분기 요청 |
+| 검색 기능            | 키워드 입력 후 서버 검색 API 호출로 필터링된 리포트 제공 |
+| 리스트 무한 스크롤   | 스크롤 하단 도달 시 자동으로 추가 로드 |
+| 새로고침 지원        | SwipeRefreshLayout으로 전체 리포트 새로 불러오기 |
+| 로딩 애니메이션      | ShimmerFrameLayout으로 로딩 중 UI 표시 |
+| 더미 데이터           | 서버 응답 실패 시 더미 리포트로 예외 처리 |
 
 ---
 
-#### 2. 검색 기능
+## 🔧 주요 로직 설명
 
-- **기능 설명**: 검색창에 키워드를 입력 후 버튼 클릭 또는 키보드의 검색 액션을 통해 관련 리포트를 검색합니다.
-- **핵심 메서드**: `performSearch(String query)`, `fetchItemsFromServer("all")`
-- **관련 코드**:
-  ```java
-  searchButton.setOnClickListener(v -> {
-      String query = searchInput.getText().toString().trim();
-      if (!query.isEmpty()) performSearch(query);
-  });
+### 🧭 탭 필터 처리 - `setupTabListener()`
 
-  private void performSearch(String query) {
-      currentQuery = query;
-      fetchItemsFromServer("all");
-  }
-  ```
+```java
+tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
+    @Override
+    public void onTabSelected(TabLayout.Tab tab) {
+        filterItemsByTab(tab.getPosition()); // 전체, 종목, 산업 순
+    }
+});
+```
 
 ---
 
-#### 3. API 데이터 로딩 및 처리
+### 🔎 검색 실행 - `performSearch()`
 
-- **기능 설명**: 서버 API를 통해 데이터를 비동기적으로 가져오고, 파싱하여 RecyclerView에 표시합니다.
-- **핵심 메서드**: `fetchItemsFromServer()`, `parseJsonAndAddItems()`
-- **관련 코드**:
-  ```java
-  Request request = new Request.Builder().url(url).build();
-
-  client.newCall(request).enqueue(new Callback() {
-      @Override
-      public void onResponse(Call call, Response response) throws IOException {
-          if (response.isSuccessful()) {
-              String jsonResponse = response.body().string();
-              List<Item> items = parseJsonAndAddItems(jsonResponse);
-              requireActivity().runOnUiThread(() -> {
-                  reportAdapter.setItems(items);
-                  shimmerFrameLayout.stopShimmer();
-              });
-          }
-      }
-  });
-  ```
+```java
+searchButton.setOnClickListener(v -> {
+    String query = searchInput.getText().toString().trim();
+    if (!query.isEmpty()) {
+        performSearch(query);
+    }
+});
+```
 
 ---
 
-#### 4. Shimmer 로딩 처리
+### 🧩 무한 스크롤 구현
 
-- **기능 설명**: 데이터가 로드되기 전까지 사용자는 스켈레톤 UI로 로딩 상태를 확인할 수 있습니다.
-- **관련 코드**:
-  ```java
-  shimmerFrameLayout.startShimmer();
-
-  shimmerFrameLayout.stopShimmer();
-  shimmerFrameLayout.setVisibility(View.GONE);
-  recyclerView.setVisibility(View.VISIBLE);
-  ```
-
----
-
-#### 5. 새로고침 기능
-
-- **기능 설명**: 사용자가 화면을 아래로 끌어내리면 데이터를 다시 로드합니다.
-- **핵심 구성요소**: `SwipeRefreshLayout`
-- **관련 코드**:
-  ```java
-  swipeRefreshLayout.setOnRefreshListener(() -> {
-      currentPage = 1;
-      allItems.clear();
-      currentQuery = null;
-      fetchItemsFromServer("all");
-      swipeRefreshLayout.setRefreshing(false);
-  });
-  ```
+```java
+recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
+    @Override
+    public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {
+        if (!isLoading && lastVisibleItem + 1 >= totalItemCount) {
+            loadNextPage();
+        }
+    }
+});
+```
 
 ---
 
-#### 6. 페이징 처리 (스크롤 시 추가 로딩)
+### 📦 서버 데이터 요청 및 반영
 
-- **기능 설명**: 리스트의 끝에 도달하면 다음 페이지 데이터를 자동으로 불러옵니다.
-- **핵심 메서드**: `loadNextPage()`
-- **관련 코드**:
-  ```java
-  recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
-      @Override
-      public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {
-          int lastVisibleItem = layoutManager.findLastVisibleItemPosition();
-          int totalItemCount = layoutManager.getItemCount();
+```java
+client.newCall(request).enqueue(new Callback() {
+    @Override
+    public void onResponse(Call call, Response response) throws IOException {
+        List<Item> items = parseJsonAndAddItems(response.body().string());
+        requireActivity().runOnUiThread(() -> {
+            reportAdapter.setItems(items);
+            shimmerFrameLayout.setVisibility(View.GONE);
+            recyclerView.setVisibility(View.VISIBLE);
+        });
+    }
+});
+```
 
-          if (!isLoading && totalItemCount <= (lastVisibleItem + 1)) {
-              loadNextPage();
-          }
-      }
-  });
-  ```
+---
+
+### ✨ Shimmer 애니메이션 처리
+
+```java
+shimmerFrameLayout.startShimmer();
+LinearLayout shimmerLayout = view.findViewById(R.id.shimmer_linear);
+for (int i = 0; i < 5; i++) {
+    View skeletonView = inflater.inflate(R.layout.itembox_skeleton, shimmerLayout, false);
+    shimmerLayout.addView(skeletonView);
+}
+```
+
+---
+
+## 🔗 관련 클래스
+
+- [`ReportAdapter`](./ReportAdapter.md): SearchFragment의 RecyclerView 어댑터
+- [`Item`](./Item.md): 리포트 정보를 담는 데이터 클래스
+- [`fragment_search.xml`](./fragment_search.xml): 화면 레이아웃 구성

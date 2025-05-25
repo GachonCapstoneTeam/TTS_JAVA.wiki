@@ -94,8 +94,8 @@ shimmerLayout.startShimmer();
 
 ## 🔗 관련 클래스
 
-- [`ItemAdapter`](./ItemAdapter.md): 홈 화면 리스트를 위한 어댑터
-- [`AudioService`](./AudioService.md): 재생 상태 유지 및 오디오 컨트롤 처리
-- [`TTSHelper`](./TTSHelper.md): 텍스트를 MP3로 변환해주는 헬퍼 유틸리티
+- [`ItemAdapter`](Adapter): 홈 화면 리스트를 위한 어댑터
+- [`AudioService`](AudioService): 재생 상태 유지 및 오디오 컨트롤 처리
+- [`TTSHelper`](TTSHelper): 텍스트를 MP3로 변환해주는 헬퍼 유틸리티
 
 ---

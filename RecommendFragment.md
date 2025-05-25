@@ -80,11 +80,3 @@ for (int i = 0; i < contents.length(); i++) {
 
 ---
 
-## 🔗 관련 클래스
-
-- [`RecommendPagerAdapter`](./RecommendPagerAdapter.md): 추천 리포트 ViewPager 어댑터
-- [`RankPagerAdapter`](./RankPagerAdapter.md): 인기 리포트 ViewPager 어댑터
-- [`Item`](./Item.md): 리포트 데이터 클래스
-- [`fragment_recommend.xml`](./fragment_recommend.xml): 화면 레이아웃 구성
-
----

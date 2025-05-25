@@ -1,0 +1,26 @@
+## 📌 프로젝트 개요
+- [프로젝트 개요](ProjectOverview)
+- [앱 구조 및 아키텍처](Architecture)
+
+## 📱 화면별 기능
+- [기능 요약](ScreenSummary)
+  - [HomeFragment](HomeFragment)
+  - [SearchFragment](SearchFragment)
+  - [RecommendFragment](RecommendFragment)
+  - [PlayerActivity](PlayerActivity)
+
+## 🔧 주요 클래스 및 로직
+- [요약 보기](CoreLogic)
+  - [AudioService](AudioService)
+  - [TTSHelper](TTSHelper)
+  - [Adapter](Adapter)
+  - [PreferenceUtil](PreferenceUtil)
+
+## 🌐 API
+- [API 연동 요약](APIOverview)
+
+## 🔐 인증 흐름
+- [사용자 인증 흐름](AuthFlow)
+
+## 🛠 기술 스택
+- [사용 기술 스택](TechStack)

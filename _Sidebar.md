@@ -1,5 +1,5 @@
 ## 📌 프로젝트 개요
-- [프로젝트 개요](ProjectOverview)
+- [프로젝트 개요](home_new#프로젝트 개요)
 - [앱 구조 및 아키텍처](Architecture)
 
 ## 📱 화면별 기능

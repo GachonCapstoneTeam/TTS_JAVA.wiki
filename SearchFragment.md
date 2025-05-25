@@ -95,6 +95,4 @@ for (int i = 0; i < 5; i++) {
 
 ## 🔗 관련 클래스
 
-- [`ReportAdapter`](./ReportAdapter.md): SearchFragment의 RecyclerView 어댑터
-- [`Item`](./Item.md): 리포트 정보를 담는 데이터 클래스
-- [`fragment_search.xml`](./fragment_search.xml): 화면 레이아웃 구성
+- [`ReportAdapter`](ReportAdapter): SearchFragment의 RecyclerView 어댑터

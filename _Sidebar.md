@@ -17,10 +17,10 @@
   - [PreferenceUtil](PreferenceUtil)
 
 ## 🌐 API
-- [API 연동 요약](APIOverview)
+- [API 연동 요약](main#API-연동-요약)
 
 ## 🔐 인증 흐름
-- [사용자 인증 흐름](AuthFlow)
+- [사용자 인증 흐름](main#사용자-인증-흐름)
 
 ## 🛠 기술 스택
-- [사용 기술 스택](TechStack)
+- [사용 기술 스택](main#사용-기술-스택)

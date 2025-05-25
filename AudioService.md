@@ -95,6 +95,6 @@ mediaPlayer.setOnCompletionListener(mp -> {
 
 ## 🔗 관련 클래스
 
-- [`HomeFragment`](./HomeFragment.md): 재생 요청을 보내는 주요 UI
-- [`OriginalActivity`](./PlayerActivity.md): 전체화면 플레이어 인터페이스
-- [`TTSHelper`](./TTSHelper.md): 텍스트 → 오디오 파일 생성
+- [`HomeFragment`](HomeFragment): 재생 요청을 보내는 주요 UI
+- [`OriginalActivity`](PlayerActivity): 전체화면 플레이어 인터페이스
+- [`TTSHelper`](TTSHelper): 텍스트 → 오디오 파일 생성

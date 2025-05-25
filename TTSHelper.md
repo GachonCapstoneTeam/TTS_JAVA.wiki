@@ -60,7 +60,7 @@ try (FileOutputStream fos = new FileOutputStream(audioFile)) {
 
 ## 🔗 관련 클래스 및 사용 위치
 
-- [`AudioService`](./AudioService.md): 오디오 재생 처리
+- [`AudioService`](AudioService): 오디오 재생 처리
 - `ReportAdapter` 및 `HomeFragment`에서 사용되어 TTS 결과를 재생
 
 ---

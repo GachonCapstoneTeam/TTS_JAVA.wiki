@@ -17,6 +17,8 @@
 | 다음/이전 트랙 제어   | OriginalActivity에서 재생목록 순환 가능 |
 | 종료 시 상태 저장     | 재생 위치 및 재생 여부를 HomeFragment에 전달 |
 
+![오디오 재생](https://github.com/user-attachments/assets/1e46fe4b-2b07-4a78-8591-755993181da9)
+
 ---
 
 ## 🔧 주요 로직 설명

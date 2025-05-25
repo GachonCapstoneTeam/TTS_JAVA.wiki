@@ -3,14 +3,14 @@
 - [앱 구조 및 아키텍처](main#앱-구조-및-아키텍처)
 
 ## 📱 화면별 기능
-- [기능 요약](ScreenSummary)
+- [기능 요약](화면 별 기능 상세 설명)
   - [HomeFragment](HomeFragment)
   - [SearchFragment](SearchFragment)
   - [RecommendFragment](RecommendFragment)
   - [PlayerActivity](PlayerActivity)
 
 ## 🔧 주요 클래스 및 로직
-- [요약 보기](CoreLogic)
+- [요약 보기](주요 로직 및 클래스 설명)
   - [AudioService](AudioService)
   - [TTSHelper](TTSHelper)
   - [Adapter](Adapter)

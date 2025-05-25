@@ -15,6 +15,8 @@
 | 트랙 위치 지정 재생/이동     | 재생 위치 지정 및 `seekTo()` 지원 |
 | 상태 유지 및 재생 동기화     | Home ↔ Original 간 재생 상태 유지 지원 |
 
+![오디오 재생](https://github.com/user-attachments/assets/1e46fe4b-2b07-4a78-8591-755993181da9)
+
 ---
 
 ## 🔧 주요 로직 설명

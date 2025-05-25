@@ -164,6 +164,8 @@ TalkStock은 사용자 편의성과 정보 접근성을 고려해 **핵심 화�
 TalkStock 앱은 Django 기반 백엔드 서버와 REST API를 통해 통신합니다.  
 프론트엔드에서는 `OkHttpClient`를 사용하여 요청하며, JSON 응답을 파싱합니다.
 
+![시스템 구성도](https://github.com/user-attachments/assets/067d1881-415a-4f9e-b523-bf0e186619da)
+
 ---
 
 ## 📬 API 요청 방식 요약

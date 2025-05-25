@@ -13,6 +13,8 @@
 | 전체 초기화 기능      | `clearAll()`을 통해 모든 저장값 초기화 |
 | 전체 항목 조회       | `getAll()`로 전체 저장 항목을 Map 형태로 반환 |
 
+![플레이리스트 기능2](https://github.com/user-attachments/assets/9cee8b8b-e5d1-4c31-a3ba-a64da9c3dd35)
+
 ---
 
 ## 🔧 주요 로직

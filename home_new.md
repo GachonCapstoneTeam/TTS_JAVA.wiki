@@ -38,7 +38,7 @@ TalkStock은 총 **4개의 핵심 화면(Activity/Fragment)**으로 구성됩니
 
 ## 🧭 화면 전환 흐름
 
-(추가 예정)
+![메뉴 구조도](https://github.com/user-attachments/assets/ae334544-bde7-4b51-b090-2eb35b6ab4e0)
 
 ---
 

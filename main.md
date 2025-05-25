@@ -310,7 +310,7 @@ googleSignInClient.signOut().addOnCompleteListener(task -> {
 
 ## 🧭 사용자 인증 흐름 요약
 
-(시퀀스 다이어그램 추가 필요)
+![로그인 및 추천](https://github.com/user-attachments/assets/e2aa0527-2750-46d6-b0e4-133419aa7f99)
 
 ---
 
@@ -379,8 +379,16 @@ TalkStock는 Android 기반의 증권 리포트 오디오 요약 앱으로,
 ## 📦 라이브러리 목록 (build.gradle)
 
 ```gradle
-implementation 'com.squareup.okhttp3:okhttp:4.12.0'
-implementation 'com.facebook.shimmer:shimmer:0.5.0'
-implementation 'com.google.firebase:firebase-auth'
-implementation 'com.google.android.gms:play-services-auth'
-implementation 'com.google.firebase:firebase-database'
+    implementation ("com.squareup.okhttp3:okhttp:4.9.2")
+    implementation ("com.google.android.material:material:1.9.0")
+    implementation ("com.squareup.retrofit2:retrofit:2.6.4")
+    implementation ("com.squareup.retrofit2:converter-gson:2.6.4")
+    implementation ("androidx.viewpager2:viewpager2:1.0.0")
+    implementation ("com.tbuonomo:dotsindicator:5.0")
+    implementation ("com.facebook.shimmer:shimmer:0.5.0")
+    implementation(platform("com.google.firebase:firebase-bom:33.12.0"))
+    implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.android.gms:play-services-auth:21.2.0")
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
+```

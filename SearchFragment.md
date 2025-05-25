@@ -15,6 +15,8 @@
 | 로딩 애니메이션      | ShimmerFrameLayout으로 로딩 중 UI 표시 |
 | 더미 데이터           | 서버 응답 실패 시 더미 리포트로 예외 처리 |
 
+![검색](https://github.com/user-attachments/assets/35e2cc84-1ad5-47a6-b29f-07f96a8a68a8)
+
 ---
 
 ## 🔧 주요 로직 설명

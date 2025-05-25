@@ -1,26 +1,26 @@
-## 📌 프로젝트 개요
+## 프로젝트 개요
 - [프로젝트 개요](Main#프로젝트-개요)
 - [앱 구조 및 아키텍처](Main#앱-구조-및-아키텍처)
 
-## 📱 화면별 기능
+## 화면별 기능
 - [기능 요약](화면-별-기능-상세-설명)
   - [HomeFragment](HomeFragment)
   - [SearchFragment](SearchFragment)
   - [RecommendFragment](RecommendFragment)
   - [PlayerActivity](PlayerActivity)
 
-## 🔧 주요 클래스 및 로직
+## 주요 클래스 및 로직
 - [요약 보기](주요-로직-및-클래스-설명)
   - [AudioService](AudioService)
   - [TTSHelper](TTSHelper)
   - [Adapter](Adapter)
   - [PreferenceUtil](PreferenceUtil)
 
-## 🌐 API
+## API
 - [API 연동 요약](Main#API-연동-요약)
 
-## 🔐 인증 흐름
+## 인증 흐름
 - [사용자 인증 흐름](Main#사용자-인증-흐름)
 
-## 🛠 기술 스택
+## 기술 스택
 - [사용 기술 스택](Main#사용-기술-스택)

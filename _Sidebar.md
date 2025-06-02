@@ -13,7 +13,7 @@
 
 ## ⚙️ 주요 클래스 및 로직
 - [요약 보기](주요-로직-및-클래스-설명)
-  - [Crawling‐Stocks Report](Crawling‐Stocks Report)
+  - [CrawlingReport(Industry)](Crawling‐Stocks Report)
   - [Crawling‐Industry Report](Crawling‐Industry Report)
   - [AudioService](AudioService)
   - [TTSHelper](TTSHelper)

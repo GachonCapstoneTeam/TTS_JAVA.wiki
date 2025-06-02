@@ -363,7 +363,7 @@ TalkStock는 Android 기반의 증권 리포트 오디오 요약 앱으로,
 |------|------|------|
 | 웹 프레임워크 | Django REST Framework | RESTful API 서버 구성 |
 | 서버 | Python (3.10+) | API 로직 처리 및 응답 제공 |
-| DB | SQLite / Firebase Realtime DB | 사용자 정보 및 리포트 저장 |
+| DB | mongoDB / mySQL / Firebase Realtime DB | 사용자 정보 및 리포트 저장 |
 | 요약 기능 | GPT API (OpenAI) | 리포트 요약 자동화 처리 |
 
 ---

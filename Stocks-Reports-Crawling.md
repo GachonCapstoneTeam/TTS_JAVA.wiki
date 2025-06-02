@@ -20,7 +20,7 @@
 
 ## 🔧 주요 로직 설명
 
-### 전체 리포트 크롤링 및 저장 - fetch_all_reports()
+### 전체 리포트 크롤링 및 저장 - fetch_stock_reports()
 ```python
 def fetch_stock_reports(category_name, category_url, pages, industry_data)
 ```

@@ -1,4 +1,4 @@
-#  📄 Stock Report Crawling
+#  📄 Crawling Stock Report 
 `Stock Report Crawling` 네이버 리포트에서 제공하는 `종목분석 리포트`에 대한 내용을 크롤링 한 것으로, 종목분석 리포트의 화면 구성에 맞춰서 크롤링을 진행하기 위한 코드입니다. `BeautifulSoup`을 사용하여 크롤링하였으며, 크롤링된 데이터는 `mongoDB`에 저장됩니다. 
 
 ---

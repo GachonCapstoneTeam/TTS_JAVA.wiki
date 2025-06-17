@@ -53,6 +53,10 @@ TalkStock은 **단일 Activity - 다중 Fragment 구조**로 설계되며, 다�
 - **오디오 재생 서비스**: `ForegroundService`를 통해 Fragment/Activity 간 이어듣기 유지
 - **UI 동기화**: `LocalBroadcastManager`를 통해 좋아요 상태 반영 등 처리
 
+
+### 시스템 아키텍처
+![시스템 아키텍처](https://github.com/user-attachments/assets/b2a273e7-052a-4b91-aa32-f01c33e791f9)
+
 ---
 
 ## 🗂️ 저장 구조 요약
